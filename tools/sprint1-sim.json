@@ -1,0 +1,330 @@
+{
+ "committedSWP": 133,
+ "days": [
+  "start",
+  "12/07",
+  "12/08",
+  "12/09",
+  "12/10",
+  "12/11",
+  "12/14",
+  "12/15",
+  "12/16",
+  "12/17",
+  "12/18"
+ ],
+ "ideal": [
+  133.0,
+  119.7,
+  106.4,
+  93.1,
+  79.8,
+  66.5,
+  53.2,
+  39.9,
+  26.6,
+  13.3,
+  0.0
+ ],
+ "remaining": [
+  133,
+  130,
+  122,
+  107,
+  97,
+  89,
+  80,
+  74,
+  64,
+  52,
+  46
+ ],
+ "items": {
+  "E01-T01": {
+   "status": "Done",
+   "doneDay": 2,
+   "owner": "Chi (BE)",
+   "swp": 5,
+   "hours": 8,
+   "actualHours": 8
+  },
+  "E01-T09": {
+   "status": "Done",
+   "doneDay": 4,
+   "owner": "Chi (BE)",
+   "swp": 4,
+   "hours": 7,
+   "actualHours": 7
+  },
+  "E01-T13": {
+   "status": "Done",
+   "doneDay": 7,
+   "owner": "Chi (BE)",
+   "swp": 6,
+   "hours": 9,
+   "actualHours": 13
+  },
+  "E01-T07": {
+   "status": "Done",
+   "doneDay": 8,
+   "owner": "Chi (BE)",
+   "swp": 5,
+   "hours": 8,
+   "actualHours": 8
+  },
+  "E01-T08": {
+   "status": "In Review",
+   "doneDay": null,
+   "owner": "Chi (BE)",
+   "swp": 6,
+   "hours": 9,
+   "actualHours": 14
+  },
+  "E01-T10": {
+   "status": "Done",
+   "doneDay": 10,
+   "owner": "Chi (BE)",
+   "swp": 6,
+   "hours": 9,
+   "actualHours": 11
+  },
+  "E13-T02": {
+   "status": "Done",
+   "doneDay": 4,
+   "owner": "Chi (BE)",
+   "swp": 3,
+   "hours": 6,
+   "actualHours": 6
+  },
+  "E13-T01": {
+   "status": "Done",
+   "doneDay": 3,
+   "owner": "Bình (BE)",
+   "swp": 5,
+   "hours": 8,
+   "actualHours": 8
+  },
+  "E01-T02": {
+   "status": "Done",
+   "doneDay": 3,
+   "owner": "Bình (BE)",
+   "swp": 4,
+   "hours": 7,
+   "actualHours": 7
+  },
+  "E01-T03": {
+   "status": "Done",
+   "doneDay": 5,
+   "owner": "Bình (BE)",
+   "swp": 4,
+   "hours": 7,
+   "actualHours": 7
+  },
+  "E01-T04": {
+   "status": "Done",
+   "doneDay": 6,
+   "owner": "Bình (BE)",
+   "swp": 3,
+   "hours": 6,
+   "actualHours": 6
+  },
+  "E01-T05": {
+   "status": "Done",
+   "doneDay": 8,
+   "owner": "Bình (BE)",
+   "swp": 5,
+   "hours": 8,
+   "actualHours": 8
+  },
+  "E01-T06": {
+   "status": "Blocked",
+   "doneDay": null,
+   "owner": "Bình (BE)",
+   "swp": 6,
+   "hours": 9,
+   "actualHours": 7
+  },
+  "E01-T11": {
+   "status": "In Progress",
+   "doneDay": null,
+   "owner": "Bình (BE)",
+   "swp": 5,
+   "hours": 8,
+   "actualHours": 5
+  },
+  "E01-T14": {
+   "status": "Todo",
+   "doneDay": null,
+   "owner": "Bình (BE)",
+   "swp": 5,
+   "hours": 8,
+   "actualHours": 0
+  },
+  "E02-T06": {
+   "status": "Done",
+   "doneDay": 2,
+   "owner": "Dũng (FE)",
+   "swp": 3,
+   "hours": 6,
+   "actualHours": 6
+  },
+  "E02-T05-S1": {
+   "status": "Done",
+   "doneDay": 3,
+   "owner": "Dũng (FE)",
+   "swp": 1,
+   "hours": 4,
+   "actualHours": 4
+  },
+  "E11-T04": {
+   "status": "Done",
+   "doneDay": 5,
+   "owner": "Dũng (FE)",
+   "swp": 4,
+   "hours": 7,
+   "actualHours": 7
+  },
+  "E11-T11": {
+   "status": "Done",
+   "doneDay": 6,
+   "owner": "Dũng (FE)",
+   "swp": 3,
+   "hours": 6,
+   "actualHours": 6
+  },
+  "E09-T06": {
+   "status": "In Review",
+   "doneDay": null,
+   "owner": "Dũng (FE)",
+   "swp": 4,
+   "hours": 7,
+   "actualHours": 8
+  },
+  "E05-T04-S1": {
+   "status": "Done",
+   "doneDay": 9,
+   "owner": "Dũng (FE)",
+   "swp": 2,
+   "hours": 5,
+   "actualHours": 5
+  },
+  "E05-T04-S2": {
+   "status": "In Progress",
+   "doneDay": null,
+   "owner": "Dũng (FE)",
+   "swp": 2,
+   "hours": 5,
+   "actualHours": 3
+  },
+  "E13-T12": {
+   "status": "Done",
+   "doneDay": 3,
+   "owner": "Giang (QA)",
+   "swp": 5,
+   "hours": 8,
+   "actualHours": 8
+  },
+  "E01-T15": {
+   "status": "In Review",
+   "doneDay": null,
+   "owner": "Giang (QA)",
+   "swp": 6,
+   "hours": 9,
+   "actualHours": 7
+  },
+  "E08-T13-S1": {
+   "status": "Todo",
+   "doneDay": null,
+   "owner": "Giang (QA)",
+   "swp": 4,
+   "hours": 7,
+   "actualHours": 0
+  },
+  "E13-T11": {
+   "status": "Done",
+   "doneDay": 9,
+   "owner": "Giang (QA)",
+   "swp": 6,
+   "hours": 9,
+   "actualHours": 11
+  },
+  "E11-T20": {
+   "status": "Blocked",
+   "doneDay": null,
+   "owner": "Minh (PL)",
+   "swp": 2,
+   "hours": 5,
+   "actualHours": 3
+  },
+  "E08-T16": {
+   "status": "Blocked",
+   "doneDay": null,
+   "owner": "Minh (PL)",
+   "swp": 3,
+   "hours": 6,
+   "actualHours": 2
+  },
+  "E12-T04": {
+   "status": "Blocked",
+   "doneDay": null,
+   "owner": "Minh (PL)",
+   "swp": 3,
+   "hours": 6,
+   "actualHours": 2
+  },
+  "E05-T06": {
+   "status": "Done",
+   "doneDay": 6,
+   "owner": "Minh (PL)",
+   "swp": 3,
+   "hours": 6,
+   "actualHours": 7
+  },
+  "E13-T10": {
+   "status": "Done",
+   "doneDay": 1,
+   "owner": "Minh (PL)",
+   "swp": 3,
+   "hours": 6,
+   "actualHours": 7
+  },
+  "E10-T04": {
+   "status": "Done",
+   "doneDay": 4,
+   "owner": "Minh (PL)",
+   "swp": 3,
+   "hours": 6,
+   "actualHours": 6
+  },
+  "E13-T08": {
+   "status": "Done",
+   "doneDay": 9,
+   "owner": "Minh (PL)",
+   "swp": 4,
+   "hours": 7,
+   "actualHours": 7
+  }
+ },
+ "sprint2Planned": [
+  "E01-T12",
+  "E03-T01",
+  "E03-T02",
+  "E03-T03",
+  "E03-T04",
+  "E03-T05",
+  "E03-T06",
+  "E03-T07",
+  "E04-T01",
+  "E04-T02",
+  "E04-T07",
+  "E07-T01",
+  "E07-T02",
+  "E02-T01",
+  "E08-T01",
+  "E08-T02",
+  "E08-T03",
+  "E08-T04",
+  "E08-T05",
+  "E08-T06"
+ ]
+}
